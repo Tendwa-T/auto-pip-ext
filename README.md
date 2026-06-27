@@ -24,7 +24,7 @@ No configuration needed. Install it, play a video, switch tabs, and the video fo
 1. Clone or download this repository:
 
     ```bash
-    git clone https://github.com/your-username/auto-pip-ext.git
+    git clone https://github.com/Tendwa-T/auto-pip-ext.git
     ```
 
 2. Open your browser's extension page:
