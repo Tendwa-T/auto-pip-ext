@@ -1,0 +1,21 @@
+{
+	"manifest_version": 3,
+	"name": "YouTube Auto PiP",
+	"version": "1.3",
+	"description": "Automatically triggers Picture-in-Picture on YouTube when switching tabs.",
+	"permissions": ["tabs"],
+	"background": {
+		"service_worker": "background.js"
+	},
+	"action": {
+		"default_popup": "popup.html",
+		"default_title": "YouTube Auto PiP"
+	},
+	"content_scripts": [
+		{
+			"matches": ["*://*.youtube.com/*"],
+			"js": ["content.js"],
+			"run_at": "document_idle"
+		}
+	]
+}
